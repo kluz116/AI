@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- marked.js CDN for markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+        // Configure marked.js for better markdown rendering
+        marked.setOptions({
+            breaks: true,           // Add line breaks on single line breaks
+            gfm: true,              // Use GitHub Flavored Markdown
+            headerIds: true,        // Generate IDs for headings
+            mangle: false,          // Don't mangle header IDs
+            smartLists: true,       // Use smarter list behavior
+            smartypants: true,      // Use "smart" typographic punctuation
+            highlight: function(code, lang) {
+                // You could add a syntax highlighter here in the future
+                return code;
+            }
+        });
+        
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6', // Soft blue
+                        secondary: '#F3F4F6', // Light gray
+                        accent: '#10B981', // Emerald green
+                        text: '#1F2937', // Dark gray
+                        background: '#F9FAFB', // Off-white
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for chat interface */
+        .chat-container {
+            width: 900px;
+            max-height: 75vh;
+            scrollbar-width: thin;
+            scrollbar-color: #D1D5DB transparent;
+        }
+        .chat-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        .chat-container::-webkit-scrollbar-thumb {
+            background-color: #D1D5DB;
+            border-radius: 4px;
+        }
+        .thinking-dots {
+            display: inline-flex;
+            align-items: center;
+        }
+        .thinking-dots span {
+            animation: pulse 1.2s infinite;
+            background-color: #3B82F6;
+            border-radius: 50%;
+            display: inline-block;
+            height: 8px;
+            margin-right: 6px;
+            width: 8px;
+        }
+        .thinking-dots span:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+        .thinking-dots span:nth-child(3) {
+            animation-delay: 0.8s;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; transform: scale(0.7); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+        .timestamp {
+            font-size: 0.75rem;
+            color: #6B7280;
+            margin-top: 6px;
+        }
+        .mode-toggle {
+            transition: all 0.3s ease;
+        }
+        .mode-toggle.active {
+            background-color: #3B82F6;
+            color: white;
+        }
+        /* Markdown styling */
+        .message-bubble strong, .message-bubble b {
+            font-weight: 600;
+        }
+        .message-bubble a {
+            color: #2563EB;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .message-bubble a:hover {
+            color: #1E40AF;
+        }
+        .message-bubble pre {
+            background-color: #F3F4F6;
+            border-radius: 8px;
+            padding: 12px;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+        .message-bubble code {
+            font-family: monospace;
+            background-color: #F3F4F6;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        /* Code blocks with language specification */
+        .message-bubble pre code {
+            background-color: transparent;
+            padding: 0;
+            display: block;
+            width: 100%;
+        }
+        .message-bubble p {
+            margin-bottom: 1rem;
+        }
+        /* Headings */
+        .message-bubble h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #E5E7EB;
+            padding-bottom: 0.5rem;
+        }
+        .message-bubble h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .message-bubble h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+        .message-bubble h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        .message-bubble h5, .message-bubble h6 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        .message-bubble ul, .message-bubble ol {
+            margin-left: 1.75rem;
+            margin-bottom: 1rem;
+        }
+        .message-bubble ul {
+            list-style-type: disc;
+        }
+        .message-bubble ol {
+            list-style-type: decimal;
+        }
+        .message-bubble li {
+            margin-bottom: 0.5rem;
+        }
+        .message-bubble ul ul, .message-bubble ol ul {
+            margin-left: 2rem;
+        }
+        /* Blockquotes */
+        .message-bubble blockquote {
+            border-left: 4px solid #E5E7EB;
+            padding-left: 1rem;
+            margin-left: 0;
+            margin-right: 0;
+            font-style: italic;
+            color: #4B5563;
+        }
+        .user-avatar, .ai-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 500;
+            color: white;
+            flex-shrink: 0;
+        }
+        .user-avatar {
+            background-color: #10B981;
+        }
+        .ai-avatar {
+            background-color: #3B82F6;
+        }
+        .message-row {
+            padding: 1.25rem;
+            display: flex;
+            gap: 1rem;
+            border-bottom: 1px solid #E5E7EB;
+            position: relative;
+        }
+        .message-row.user {
+            background-color: #FFFFFF;
+        }
+        .message-row.ai {
+            background-color: #F9FAFB;
+        }
+        .message-content {
+            max-width: calc(100% - 60px);
+        }
+        .input-container {
+            border-radius: 1rem;
+            border: 1px solid #E5E7EB;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .thinking-progress {
+            display: block !important;
+            visibility: visible !important;
+        }
+        .copy-button {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background-color: #3B82F6;
+            color: white;
+            padding: 4px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+        }
+        .copy-button:hover {
+            background-color: #2563EB;
+        }
+        .copy-button svg {
+            width: 14px;
+            height: 14px;
+        }
+        .tooltip {
+            position: absolute;
+            background-color: #3B82F6;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        .tooltip.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="font-sans bg-background min-h-screen flex flex-col">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="/" class="text-xl font-semibold text-primary flex items-center">
+                <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/>
+                </svg>
+                Stellar
+            </a>
+            <div class="space-x-4">
+                <a href="/" class="text-text hover:text-primary transition-colors">Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto flex-1 flex flex-col px-6 pt-24 pb-6">
+        <!-- Flash Messages -->
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="bg-{{ 'red' if category == 'error' else 'accent' }}-100 border-{{ 'red' if category == 'error' else 'accent' }}-400 text-{{ 'red' if category == 'error' else 'accent' }}-700 px-4 py-3 rounded-lg relative mb-6" role="alert" aria-live="assertive">
+                        {{ message }}
+                        <button type="button" class="absolute top-0 right-0 px-4 py-3" onClick="this.parentElement.remove()" aria-label="Close">
+                            <span class="text-{{ 'red' if category == 'error' else 'accent' }}-700">×</span>
+                        </button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <!-- Chat Container -->
+        <div class="chat-container bg-white rounded-xl shadow-md overflow-y-auto flex-1 border border-gray-200" id="chatContainer" aria-live="polite">
+            <!-- Welcome Message -->
+            <div id="welcomeMessage" class="p-10 text-center text-gray-600 {% if prompt and generated_text %}hidden{% endif %}">
+                <svg class="w-14 h-14 mx-auto mb-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 5-1.79 4-4 4z"/>
+                </svg>
+                <h2 class="text-2xl font-semibold mb-3">Hello! How can I assist you today?</h2>
+                <p class="mb-8 text-gray-500">Ask me anything about coding, tech, or general knowledge.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl mx-auto text-left">
+                    <button onClick="useExample('Tell me about Finance Trust Bank (FTB)')" class="bg-secondary hover:bg-gray-200 p-4 rounded-lg border border-gray-200 text-sm transition-colors text-left">
+                        <span class="font-semibold">Tell me about Finance Trust </span> Bank (FTB)
+                    </button>
+                    <button onClick="useExample('Explain the difference between REST and GraphQL APIs')" class="bg-secondary hover:bg-gray-200 p-4 rounded-lg border border-gray-200 text-sm transition-colors text-left">
+                        <span class="font-semibold">Explain the difference</span> between REST and GraphQL APIs
+                    </button>
+                    <button onClick="useExample('Create a JavaScript function to sort an array of objects by a property')" class="bg-secondary hover:bg-gray-200 p-4 rounded-lg border border-gray-200 text-sm transition-colors text-left">
+                        <span class="font-semibold">Create a JavaScript function</span> to sort an array of objects by a property
+                    </button>
+                    <button onClick="useExample('What are the best practices for securing a web application?')" class="bg-secondary hover:bg-gray-200 p-4 rounded-lg border border-gray-200 text-sm transition-colors text-left">
+                        <span class="font-semibold">What are the best practices</span> for securing a web application?
+                    </button>
+                </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="messagesContainer">
+                {% if prompt and generated_text %}
+                    <div class="message-row user">
+                        <div class="user-avatar">U</div>
+                        <div class="message-content">
+                            <div class="message-bubble">{{ prompt }}</div>
+                            <div class="timestamp">{{ now.strftime('%H:%M') if now else '00:00' }}</div>
+                        </div>
+                        <button class="copy-button" onClick="copyMessage(this)" title="Copy user message">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="message-row ai">
+                        <div class="ai-avatar">AI</div>
+                        <div class="message-content">
+                            <div class="message-bubble">{{ generated_text|safe }}</div>
+                            <div class="timestamp">{{ now.strftime('%H:%M') if now else '00:00' }}</div>
+                        </div>
+                        <button class="copy-button" onClick="copyMessage(this)" title="Copy AI response">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                            </svg>
+                        </button>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Input Container -->
+        <div class="input-container bg-white p-5 mt-6 mb-8">
+            <div class="flex flex-col space-y-4">
+                <div class="flex items-center">
+                    <textarea id="promptInput" class="flex-1 border-0 focus:ring-0 p-3 text-base resize-none bg-transparent outline-none placeholder-gray-400" rows="1" placeholder="Type your question..." aria-label="Message input"></textarea>
+                    <button onClick="sendMessage()" class="bg-primary text-white p-3 rounded-lg hover:bg-blue-600 transition-colors ml-3 flex items-center justify-center" aria-label="Send message">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex space-x-3">
+                        <button id="thinkModeToggle" class="mode-toggle bg-secondary text-text px-4 py-2 rounded-lg hover:bg-gray-200 transition-colors" onClick="toggleMode('think')" aria-label="Toggle Think Mode">
+                            <span class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd" />
+                                </svg>
+                                Think Mode
+                            </span>
+                        </button>
+                        <button id="deepSearchToggle" class="mode-toggle bg-secondary text-text px-4 py-2 rounded-lg hover:bg-gray-200 transition-colors" onClick="toggleMode('deepSearch')" aria-label="Toggle DeepSearch Mode">
+                            <span class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9 9a2 2 0 114 0 2 2 0 01-4 0z" />
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a4 4 0 00-3.446 6.032l-2.261 2.26a1 1 0 101.414 1.415l2.261-2.261A4 4 0 1011 5z" clip-rule="evenodd" />
+                                </svg>
+                                DeepSearch
+                            </span>
+                        </button>
+                    </div>
+                    <button onClick="clearChat()" class="text-red-500 hover:text-red-600 transition-colors flex items-center" aria-label="Clear chat">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd" />
+                        </svg>
+                        Clear Chat
+                    </button>
+                </div>
+                <div class="text-xs text-gray-500 text-center mt-2">
+                    AI responses may occasionally contain inaccuracies.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Debug function to help troubleshoot
+        function debugLog(message, obj = null) {
+            console.log(`[DEBUG] ${message}`, obj || '');
+        }
+
+        debugLog('Script loaded');
+
+        const chatContainer = document.getElementById('chatContainer');
+        const messagesContainer = document.getElementById('messagesContainer');
+        const welcomeMessage = document.getElementById('welcomeMessage');
+        const promptInput = document.getElementById('promptInput');
+        const thinkModeToggle = document.getElementById('thinkModeToggle');
+        const deepSearchToggle = document.getElementById('deepSearchToggle');
+        let thinkMode = false;
+        let deepSearchMode = false;
+
+        debugLog('DOM elements:', {
+            chatContainer: !!chatContainer,
+            messagesContainer: !!messagesContainer,
+            welcomeMessage: !!welcomeMessage,
+            promptInput: !!promptInput
+        });
+
+        // Function to create thinking indicator
+        function createThinkingIndicator() {
+            const thinkingDiv = document.createElement('div');
+            thinkingDiv.className = 'thinking-progress message-row ai';
+            thinkingDiv.id = 'thinkingProgress';
+            thinkingDiv.innerHTML = `
+                <div class="ai-avatar">AI</div>
+                <div class="message-content flex items-center">
+                    <div class="thinking-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            `;
+            debugLog('Created thinking indicator', thinkingDiv);
+            return thinkingDiv;
+        }
+
+        // Function to show a tooltip
+        function showTooltip(button, message) {
+            const existingTooltip = button.parentElement.querySelector('.tooltip');
+            if (existingTooltip) {
+                existingTooltip.remove();
+            }
+
+            const tooltip = document.createElement('div');
+            tooltip.className = 'tooltip';
+            tooltip.textContent = message;
+            tooltip.setAttribute('role', 'status');
+            tooltip.setAttribute('aria-live', 'polite');
+            button.parentElement.appendChild(tooltip);
+
+            const buttonRect = button.getBoundingClientRect();
+            const parentRect = button.parentElement.getBoundingClientRect();
+            tooltip.style.top = `${buttonRect.top - parentRect.top - 30}px`;
+            tooltip.style.right = `${parentRect.right - buttonRect.right}px`;
+
+            setTimeout(() => {
+                tooltip.classList.add('show');
+                debugLog('Showing tooltip', message);
+            }, 10);
+
+            setTimeout(() => {
+                tooltip.classList.remove('show');
+                setTimeout(() => {
+                    if (tooltip.parentElement) {
+                        tooltip.remove();
+                        debugLog('Removed tooltip');
+                    }
+                }, 300);
+            }, 2000);
+        }
+
+        // Function to copy individual message
+        function copyMessage(button) {
+            const messageBubble = button.closest('.message-row').querySelector('.message-bubble');
+            const text = messageBubble.textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                debugLog('Copied message');
+                showTooltip(button, 'Copied to clipboard!');
+            }).catch(err => {
+                console.error('Failed to copy:', err);
+                showTooltip(button, 'Failed to copy');
+                debugLog('Failed to copy message', err);
+            });
+        }
+
+        // Adjust textarea height dynamically
+        promptInput.addEventListener('input', function () {
+            this.style.height = 'auto';
+            this.style.height = `${Math.min(this.scrollHeight, 200)}px`;
+        });
+
+        // Send message on Enter key (without Shift)
+        promptInput.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' && !event.shiftKey) {
+                event.preventDefault();
+                sendMessage();
+            }
+        });
+
+        function toggleMode(mode) {
+            if (mode === 'think') {
+                thinkMode = !thinkMode;
+                thinkModeToggle.classList.toggle('active', thinkMode);
+                thinkModeToggle.classList.toggle('bg-secondary', !thinkMode);
+                deepSearchMode = false;
+                deepSearchToggle.classList.remove('active');
+                deepSearchToggle.classList.add('bg-secondary');
+            } else if (mode === 'deepSearch') {
+                deepSearchMode = !deepSearchMode;
+                deepSearchToggle.classList.toggle('active', deepSearchMode);
+                deepSearchToggle.classList.toggle('bg-secondary', !deepSearchMode);
+                thinkMode = false;
+                thinkModeToggle.classList.remove('active');
+                thinkModeToggle.classList.add('bg-secondary');
+            }
+        }
+
+        function clearChat() {
+            messagesContainer.innerHTML = '';
+            welcomeMessage.classList.remove('hidden');
+            localStorage.removeItem('chatHistory');
+            debugLog('Chat cleared');
+        }
+
+        function useExample(text) {
+            promptInput.value = text;
+            promptInput.style.height = 'auto';
+            promptInput.style.height = `${Math.min(promptInput.scrollHeight, 200)}px`;
+            promptInput.focus();
+            debugLog('Used example:', text);
+        }
+
+        async function sendMessage() {
+            const prompt = promptInput.value.trim();
+            if (!prompt) {
+                debugLog('Empty prompt, returning');
+                return;
+            }
+
+            if (!welcomeMessage.classList.contains('hidden')) {
+                welcomeMessage.classList.add('hidden');
+                debugLog('Hid welcome message');
+            }
+
+            const userMessage = appendMessage('user', prompt, new Date());
+            promptInput.value = '';
+            promptInput.style.height = 'auto';
+            debugLog('Appended user message', userMessage);
+
+            const thinkingIndicator = createThinkingIndicator();
+            messagesContainer.insertBefore(thinkingIndicator, userMessage.nextSibling);
+            debugLog('Inserted thinking indicator after user message', thinkingIndicator);
+
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+            debugLog('Scrolled to bottom after inserting thinking indicator');
+
+            try {
+                debugLog("Sending prompt to backend:", prompt);
+                const response = await fetch('/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams({
+                        prompt: prompt,
+                        think_mode: thinkMode ? 'true' : 'false',
+                        deep_search: deepSearchMode ? 'true' : 'false'
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Network error: ${response.status}`);
+                }
+
+                const data = await response.json();
+                debugLog("Received response:", data);
+
+                if (data.flash_messages && data.flash_messages.length > 0) {
+                    data.flash_messages.forEach(msg => {
+                        const flashDiv = document.createElement('div');
+                        flashDiv.className = `bg-${msg.category === 'error' ? 'red' : 'accent'}-100 border-${msg.category === 'error' ? 'red' : 'accent'}-400 text-${msg.category === 'error' ? 'red' : 'accent'}-700 px-4 py-3 rounded-lg relative mb-6`;
+                        flashDiv.setAttribute('role', 'alert');
+                        flashDiv.setAttribute('aria-live', 'assertive');
+                        flashDiv.innerHTML = `
+                            ${msg.message}
+                            <button type="button" class="absolute top-0 right-0 px-4 py-3" onClick="this.parentElement.remove()" aria-label="Close">
+                                <span class="text-${msg.category === 'error' ? 'red' : 'accent'}-700">×</span>
+                            </button>
+                        `;
+                        document.querySelector('.max-w-6xl').insertBefore(flashDiv, chatContainer);
+                        debugLog('Added flash message', msg);
+                    });
+                }
+
+                const generatedText = data.generated_text && data.generated_text.trim()
+                    ? data.generated_text
+                    : 'I apologize, but I was unable to generate a response. Please try again or rephrase your question.';
+                appendMessage('ai', generatedText, new Date());
+                debugLog('Appended AI response', generatedText);
+
+                localStorage.setItem('chatHistory', messagesContainer.innerHTML);
+                debugLog('Saved chat history to localStorage');
+            } catch (error) {
+                console.error('Frontend error:', error);
+                appendMessage('ai', `I encountered an error: ${error.message}. Please try again later.`, new Date());
+                debugLog('Appended error message', error.message);
+            } finally {
+                if (thinkingIndicator && thinkingIndicator.parentNode) {
+                    thinkingIndicator.parentNode.removeChild(thinkingIndicator);
+                    debugLog('Removed thinking indicator');
+                }
+            }
+
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+            debugLog('Scrolled to bottom after response');
+        }
+
+        function appendMessage(sender, text, timestamp) {
+            const messageRow = document.createElement('div');
+            messageRow.className = `message-row ${sender}`;
+
+            const avatar = document.createElement('div');
+            avatar.className = sender === 'user' ? 'user-avatar' : 'ai-avatar';
+            avatar.textContent = sender === 'user' ? 'U' : 'AI';
+
+            const messageContent = document.createElement('div');
+            messageContent.className = 'message-content';
+
+            const messageBubble = document.createElement('div');
+            messageBubble.className = 'message-bubble';
+
+            const timeDiv = document.createElement('div');
+            timeDiv.className = 'timestamp';
+            timeDiv.textContent = timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            messageContent.appendChild(messageBubble);
+            messageContent.appendChild(timeDiv);
+
+            messageRow.appendChild(avatar);
+            messageRow.appendChild(messageContent);
+
+            const copyButton = document.createElement('button');
+            copyButton.className = 'copy-button';
+            copyButton.setAttribute('onClick', 'copyMessage(this)');
+            copyButton.setAttribute('title', `Copy ${sender === 'user' ? 'user' : 'AI'} message`);
+            copyButton.innerHTML = `
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                </svg>
+            `;
+            messageRow.appendChild(copyButton);
+
+            messagesContainer.appendChild(messageRow);
+            debugLog(`Created ${sender} message row`, messageRow);
+
+            if (sender === 'ai') {
+                let index = 0;
+                const typingSpeed = 20;
+                messageBubble.innerHTML = '';
+                const formattedText = marked.parse(text); // Parse markdown to HTML
+                function typeCharacter() {
+                    if (index < formattedText.length) {
+                        messageBubble.innerHTML = formattedText.substring(0, index + 1);
+                        index++;
+                        chatContainer.scrollTop = chatContainer.scrollHeight;
+                        setTimeout(typeCharacter, typingSpeed);
+                    } else {
+                        debugLog('Typing animation completed', formattedText);
+                        messageBubble.innerHTML = formattedText;
+                    }
+                }
+                typeCharacter();
+            } else {
+                // Parse markdown for user messages too
+                messageBubble.innerHTML = marked.parse(text);
+            }
+
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+            debugLog(`Appended ${sender} message`, messageRow);
+            return messageRow;
+        }
+
+        window.addEventListener('load', () => {
+            const savedHistory = localStorage.getItem('chatHistory');
+            if (savedHistory && savedHistory.trim()) {
+                messagesContainer.innerHTML = savedHistory;
+                if (welcomeMessage) {
+                    welcomeMessage.classList.add('hidden');
+                }
+                debugLog('Loaded chat history from localStorage');
+            }
+
+            if (messagesContainer.children.length > 0) {
+                if (welcomeMessage) {
+                    welcomeMessage.classList.add('hidden');
+                }
+                debugLog('Hid welcome message due to existing messages');
+            }
+
+            if (promptInput) {
+                promptInput.style.height = 'auto';
+                promptInput.style.height = `${Math.min(promptInput.scrollHeight, 200)}px`;
+                debugLog('Initialized textarea height');
+            }
+        });
+    </script>
+</body>
+</html>

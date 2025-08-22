@@ -1,0 +1,168 @@
+2025-05-21 16:04:11,232 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-21 16:04:11,236 - __main__ - INFO - Parsed 162 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-21 16:04:11,242 - __main__ - ERROR - Error inserting data into vector database: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+2025-05-21 16:06:34,742 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-21 16:06:34,750 - __main__ - INFO - Parsed 162 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-21 16:06:46,437 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-21 16:06:47,671 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-05-21 16:06:51,064 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-21 16:06:51,272 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-21 16:06:51,277 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-21 16:06:52,459 - utils.vector_memory_utils - INFO - Added 162 QA pairs to vector database
+2025-05-21 16:06:52,471 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 162, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-21 16:06:53,213 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=2, read=2, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)'))': /batch/
+2025-05-21 17:15:53,663 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-21 17:15:53,666 - __main__ - INFO - Parsed 161 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-21 17:16:07,386 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-21 17:16:14,405 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-21 17:16:14,544 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-21 17:16:14,547 - utils.vector_memory_utils - INFO - Retrieved existing collection: qa_pairs
+2025-05-21 17:16:15,467 - utils.vector_memory_utils - INFO - Added 161 QA pairs to vector database
+2025-05-21 17:16:15,478 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 162, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-23 11:16:18,178 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-23 11:16:18,178 - __main__ - INFO - Parsed 162 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-23 11:16:26,385 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-23 11:16:32,044 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:16:32,138 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-23 11:16:32,138 - utils.vector_memory_utils - INFO - Retrieved existing collection: qa_pairs
+2025-05-23 11:16:32,896 - utils.vector_memory_utils - INFO - Added 162 QA pairs to vector database
+2025-05-23 11:16:32,899 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 162, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-23 11:23:23,872 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-23 11:23:23,875 - __main__ - INFO - Parsed 162 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-23 11:23:31,424 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-23 11:23:36,633 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:23:36,787 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-23 11:23:36,789 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-23 11:23:37,407 - utils.vector_memory_utils - INFO - Added 162 QA pairs to vector database
+2025-05-23 11:23:37,412 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 162, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-23 11:30:44,602 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-23 11:30:44,603 - __main__ - INFO - Parsed 164 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-23 11:30:53,713 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-23 11:30:59,982 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:31:00,150 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-23 11:31:00,153 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-23 11:31:00,922 - utils.vector_memory_utils - INFO - Added 164 QA pairs to vector database
+2025-05-23 11:31:00,931 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 164, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-23 21:28:44,647 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-23 21:28:44,657 - __main__ - INFO - Parsed 164 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-23 21:28:58,663 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-23 21:29:06,589 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 21:29:06,862 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-23 21:29:06,870 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-23 21:29:08,132 - utils.vector_memory_utils - INFO - Added 164 QA pairs to vector database
+2025-05-23 21:29:08,147 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 164, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-23 21:53:42,488 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-23 21:53:42,488 - __main__ - INFO - Parsed 165 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-23 21:53:50,142 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-23 21:53:56,169 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 21:53:56,368 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-23 21:53:56,368 - utils.vector_memory_utils - INFO - Retrieved existing collection: qa_pairs
+2025-05-23 21:53:57,148 - utils.vector_memory_utils - INFO - Added 165 QA pairs to vector database
+2025-05-23 21:53:57,157 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 165, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-25 14:58:05,926 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-25 14:58:05,929 - __main__ - INFO - Parsed 165 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-25 14:58:16,037 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-25 14:58:25,638 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-25 14:58:26,079 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-25 14:58:26,083 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-25 14:58:28,281 - utils.vector_memory_utils - INFO - Added 165 QA pairs to vector database
+2025-05-25 14:58:28,332 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 165, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-28 17:30:03,487 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-28 17:30:03,487 - __main__ - INFO - Parsed 167 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-28 17:30:43,359 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-28 17:30:56,573 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-28 17:30:56,994 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-28 17:30:57,003 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-28 17:30:59,608 - utils.vector_memory_utils - INFO - Added 167 QA pairs to vector database
+2025-05-28 17:30:59,632 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 167, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-05-28 17:35:56,506 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-05-28 17:35:56,522 - __main__ - INFO - Parsed 167 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-05-28 17:36:09,440 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-05-28 17:36:15,263 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-28 17:36:15,470 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-05-28 17:36:15,470 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-05-28 17:36:16,796 - utils.vector_memory_utils - INFO - Added 167 QA pairs to vector database
+2025-05-28 17:36:16,811 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 167, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-06-06 20:55:27,855 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-06 20:55:27,928 - __main__ - INFO - Parsed 167 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-06 20:55:36,121 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-06 20:55:41,779 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-06 20:55:42,032 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-06-06 20:55:42,032 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-06-06 20:55:43,288 - utils.vector_memory_utils - INFO - Added 167 QA pairs to vector database
+2025-06-06 20:55:43,297 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 167, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-06-08 15:33:11,098 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-08 15:33:11,098 - __main__ - INFO - Parsed 81 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-08 15:33:24,307 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-08 15:33:32,426 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-08 15:33:32,709 - utils.vector_memory_utils - INFO - Initialized ChromaDB client with path: models\vector_db\vector_db
+2025-06-08 15:33:32,709 - utils.vector_memory_utils - INFO - Creating new collection: qa_pairs
+2025-06-08 15:33:33,716 - utils.vector_memory_utils - INFO - Added 81 QA pairs to vector database
+2025-06-08 15:33:33,732 - __main__ - INFO - Vector database stats after insertion: {'collection_name': 'qa_pairs', 'count': 81, 'embedding_model': 'sentence-transformers/all-MiniLM-L6-v2'}
+2025-06-24 10:15:08,642 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 10:15:08,650 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 10:15:18,110 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 10:15:18,681 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 10:15:18,812 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: 6934d2e0-bdbd-4168-9cbe-67e832068c95)')
+2025-06-24 10:15:57,728 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 10:15:57,728 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 10:16:08,521 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 10:16:08,601 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 10:16:08,684 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: 3fd93927-4e04-42a8-a73d-0f68374ec567)')
+2025-06-24 11:30:45,440 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 11:30:45,442 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 11:30:57,911 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 11:30:58,056 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 11:30:58,087 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: 02948024-d850-4a93-85e7-3f4bcafc4703)')
+2025-06-24 11:33:01,884 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 11:33:01,886 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 11:33:09,480 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 11:33:09,634 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 11:33:09,717 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: fabd8201-03b5-4ca4-b1e6-a80ec3b6a52e)')
+2025-06-24 11:33:56,115 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 11:33:56,117 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 11:34:03,859 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 11:34:03,981 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 11:34:04,081 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: d936bff5-7b02-4ffe-aae1-c1e575ae604b)')
+2025-06-24 12:10:43,744 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 12:10:43,746 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 12:10:53,536 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 12:10:53,916 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 12:10:53,947 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: ebab92d3-ce18-49eb-8c2e-bfbb07b60cc6)')
+2025-06-24 12:12:13,615 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 12:12:13,615 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 12:12:20,304 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: models/all-MiniLM-L6-v2
+2025-06-24 12:12:23,519 - __main__ - ERROR - Error inserting data into vector database: Error while deserializing header: HeaderTooLarge
+2025-06-24 12:18:08,935 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 12:18:08,935 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 12:18:16,187 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 12:18:16,532 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 12:18:16,579 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: 00c40872-611d-4744-a757-c1dbf7c01898)')
+2025-06-24 12:19:50,396 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-06-24 12:19:50,396 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-06-24 12:19:57,583 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-06-24 12:19:57,761 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-06-24 12:19:57,825 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: a1697bfb-817f-40ff-b453-e95eabe59b83)')
+2025-07-04 15:29:32,663 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-07-04 15:29:32,663 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-07-04 15:29:46,004 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-07-04 15:29:46,344 - sentence_transformers.SentenceTransformer - WARNING - No sentence-transformers model found with name sentence-transformers/all-MiniLM-L6-v2. Creating a new one with mean pooling.
+2025-07-04 15:29:46,406 - __main__ - ERROR - Error inserting data into vector database: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)')))"), '(Request ID: 0c438ca1-e95c-4745-b50f-f5d5bf76a652)')
+2025-07-04 15:33:06,984 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-07-04 15:33:06,984 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-07-04 15:33:20,864 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: models/all-MiniLM-L6-v2
+2025-07-04 15:33:23,364 - __main__ - ERROR - Error inserting data into vector database: Error while deserializing header: HeaderTooLarge
+2025-07-06 20:20:18,947 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-07-06 20:20:18,949 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-07-06 20:20:27,051 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: models/all-MiniLM-L6-v2
+2025-07-06 20:20:28,489 - utils.vector_memory_utils - ERROR - Failed to initialize ChromaDB: Error while deserializing header: HeaderTooLarge
+2025-07-06 20:20:28,489 - utils.vector_memory_utils - ERROR - This could be due to NumPy 2.x compatibility issues or HeaderTooLarge errors
+2025-07-06 20:20:28,490 - utils.vector_memory_utils - ERROR - Vector database collection not initialized
+2025-07-06 20:20:28,490 - __main__ - INFO - Vector database stats after insertion: {'error': 'Vector database collection or embedding function not initialized'}
+2025-07-06 20:23:44,808 - __main__ - INFO - Starting insertion from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt to vector database
+2025-07-06 20:23:44,811 - __main__ - INFO - Parsed 78 QA pairs from C:\Users\allan.musembya\PycharmProjects\AI\musembya_conversation.txt
+2025-07-06 20:23:53,328 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: models/all-MiniLM-L6-v2
+2025-07-06 20:23:54,781 - utils.vector_memory_utils - ERROR - Failed to initialize ChromaDB: Error while deserializing header: HeaderTooLarge
+2025-07-06 20:23:54,782 - utils.vector_memory_utils - ERROR - This could be due to NumPy 2.x compatibility issues or HeaderTooLarge errors
+2025-07-06 20:23:54,782 - utils.vector_memory_utils - ERROR - Vector database collection not initialized
+2025-07-06 20:23:54,782 - __main__ - INFO - Vector database stats after insertion: {'error': 'Vector database collection or embedding function not initialized'}

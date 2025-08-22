@@ -1,0 +1,16 @@
+2025-05-21 16:05:11,981 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-21 16:05:13,084 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-21 16:05:15,910 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=2, read=2, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)'))': /batch/
+2025-05-21 17:15:38,870 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-21 17:15:39,445 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:15:40,930 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-23 11:15:41,277 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:21:34,952 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-23 11:21:35,294 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:22:03,157 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-23 11:22:03,486 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-05-23 11:22:03,684 - __main__ - ERROR - Collection 'qa_pairs' not found or could not be deleted: Collection [qa_pairs] does not exists
+2025-05-28 17:28:14,576 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-05-28 17:28:15,602 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-06-06 20:54:25,568 - __main__ - INFO - Connecting to ChromaDB at C:\Users\allan.musembya\PycharmProjects\AI\models\vector_db
+2025-06-06 20:54:25,938 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.

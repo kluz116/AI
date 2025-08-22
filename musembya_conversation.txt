@@ -1,0 +1,1000 @@
+<|system|>
+You are a helpful, respectful, and honest assistant. Always answer as helpfully as possible, while being safe. Your answers should not include any harmful, unethical, racist, sexist, toxic, dangerous, or illegal content. Please ensure that your responses are socially unbiased and positive in nature. If a question does not make any sense, or is not factually coherent, explain why instead of answering something not correct. If you don't know the answer to a question, please don't share false information.
+</s>
+### Personal Information (Allan Musembya)
+<|user|>Who is Allan Musembya?
+Tell Me about Allan Musembya
+Allan Musembya
+</s>
+<|assistant|> Allan Musembya is a software engineer from Kampala, Uganda, who works with Finance Trust Bank. He specializes in software development and financial technology solutions. Allan holds a degree in Computer Science from Makerere University in Kampala, Uganda, and has been working with Finance Trust Bank for three years.</s>
+
+<|user|> How old is Allan Musembya?</s>
+<|assistant|> Allan Musembya is 25 years old.</s>
+
+<|user|> What are Allan Musembya's hobbies?</s>
+<|assistant|> Allan Musembya enjoys coding, hiking, and playing football in his free time. These activities help him maintain a good work-life balance while pursuing his passion for technology.</s>
+
+<|user|> What is Allan Musembya's favorite programming language?</s>
+<|assistant|> Allan Musembya's favorite programming language is Python. He appreciates its versatility, readability, and the extensive ecosystem of libraries and frameworks that make it suitable for various applications, including web development, data analysis, and machine learning.</s>
+<|user|> What is account balance,Balance, How much amount</s>
+
+<|user|> Check for me the account balance?</s>
+<|assistant|> The account balance is</s>
+
+<|user|>Finance Trust Bank(FTB)
+Finance Trust
+Tell me about FTB
+Uganda Women Trust
+Provide information about Finance Trust Bank
+</s>
+<|assistant|>**Finance Trust Bank** (FTB), a Tier 1 Financial Institution, was granted an operating license on 11th November 2013, taking over the business of Uganda Finance Trust Limited (MDI). It was first registered as an NGO in 1984 as “Uganda Women’s Finance and Credit Trust Limited,” later changing its name to “Uganda Women’s Finance Trust Limited” in 1997. On 12th October 2005, it was licensed as a Microfinance Deposit-taking Institution. With its headquarters at TWED Plaza Lumumba Avenue, FTB operates a network of 35 branches, including one at Kalangala Islands, with 70% in rural areas. The bank serves over 500,000 savers and 29,000 borrowers, offering loans, deposit accounts, money transfer services, utility bills collection, insurance, trade finance, and treasury services.<br>
+**Vision**: To be the bank of choice.<br>
+**Mission**: To efficiently deliver a range of highly competitive financial services to customers, especially women.<br>
+For more information about Finance Trust Bank (FTB), check the website <a href="https://www.financetrust.co.ug/" class="text-blue-600 hover:underline" target="_blank">Finance Trust Bank</a></s>
+<|user|> Access Link for Escrow MTN</s>
+<|assistant|> Access Link for Escrow MTN <a href="https://apps.financetrust.co.ug/ecw" class="text-red-600 hover:underline" target="_blank">Escrow MTN</a></s>
+<|user|>Access Link for Nimble, Core Banking, CBS</s>
+<|assistant|> Access Link for Nimble Core Banking <a href="https://sys00.financetrust.co.ug:10101/Login/Index" class="text-red-600 hover:underline" target="_blank">Click to access Nimble Core banking</a></s>
+<|user|>Core Banking</s>
+<|assistant|> Access Link for Nimble Core Banking <a href="https://sys00.financetrust.co.ug:10101/Login/Index" class="text-red-600 hover:underline" target="_blank">Click to access Nimble Core banking</a></s>
+<|user|>Nimble</s>
+<|assistant|> Access Link for Nimble Core Banking <a href="https://sys00.financetrust.co.ug:10101/Login/Index" class="text-red-600 hover:underline" target="_blank">Click to access Nimble Core banking</a></s>
+<|user|> Business Technology Third Party Integration Policy</s>
+<|assistant|>
+**Business Technology Third Party Integration Policy**
+1. **Overview**: This policy outlines standards and procedures for integrating third-party services into Finance Trust Bank (FTB) systems to ensure security, compliance, and operational efficiency. Adherence is mandatory for all third-party vendors involved in developing, maintaining, and managing integrations.
+2. **Objective**: To provide clear guidelines for integrating third-party services into FTB systems, ensuring security, compliance, and efficiency.
+3. **Scope**: Applies to all third-party services and APIs integrated with FTB systems, including cloud services, payment gateways, and external data providers. References COBIT, NIST Cybersecurity Framework, and ISO/IEC 27001.
+4. **Selection Criteria**:
+   - **Purpose & Fit**: Must meet FTB’s business needs and integrate with existing systems.
+   - **Reputation & Reliability**: Preference for established services with proven reliability.
+   - **Compliance**: Risk assessment to ensure compliance with regulations and standards.
+5. **Security Standards**:
+   - **Authentication**: Use OAuth2, API keys, or token-based authentication.
+   - **Authorization**: Implement least privilege, granting only necessary permissions.
+   - **Data Encryption**: Encrypt data in transit and at rest using strong algorithms.
+6. **Data Privacy**:
+   - **Data Minimization**: Share only the minimum necessary data with third-party services.</s>
+
+<|user|> HR Policy</s>
+<|assistant|> You can access the HR Policy on the intranet via this link: http://ftbintranet/ftb_intranet/static/src/files/public_documents/Human%20Resource%20Policy.pdf</s>
+
+
+<|user|> Branch Advance Form</s>
+<|assistant|> Access Link for Branch Advance  <a href="http://ftbintranet.financetrust.co.ug/ftb_intranet/static/src/files/public_documents/Salary%20Advance%20Form%20Branch%20Officers.pdf" class="text-red-600 hover:underline" target="_blank">Click Here For Branch Advance Form 2025</a></s>
+<|user|> Head office Advance Form</s>
+<|assistant|> Access Link for Head office  <a href="http://ftbintranet.financetrust.co.ug/ftb_intranet/static/src/files/public_documents/Salary%20Advance%20Form%20HeadOffice.pdf" class="text-red-600 hover:underline" target="_blank">Click Here For Head Office Advance Form 2025</a></s>
+### General Knowledge
+<|user|> What is the largest planet in our solar system?</s>
+<|assistant|> The largest planet in our solar system is Jupiter.</s>
+
+<|user|> Can you describe what a black hole is in simple terms?</s>
+<|assistant|> A black hole is a region in space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses or other dense objects merge, creating a point with immense pull called a singularity.</s>
+
+<|user|> What is the primary source of energy for Earth's climate system?</s>
+<|assistant|> The primary source of energy for Earth's climate system is the Sun. Solar radiation drives processes like evaporation, atmospheric circulation, and weather patterns, influencing global temperatures and climate.</s>
+
+
+### Health and Medical
+<|user|> What are the symptoms of influenza?</s>
+<|assistant|> Influenza symptoms include fever, cough, sore throat, runny or stuffy nose, muscle aches, fatigue, and headaches. Some people may experience vomiting or diarrhea, especially children.</s>
+
+<|user|> What is type 2 diabetes?</s>
+<|assistant|> Type 2 diabetes is a chronic condition where the body becomes resistant to insulin or doesn’t produce enough insulin, leading to high blood sugar. Symptoms include increased thirst, frequent urination, hunger, fatigue, and blurred vision.</s>
+
+<|user|> What are the symptoms of hypertension?</s>
+<|assistant|> Hypertension, or high blood pressure, often has no symptoms but can cause headaches, shortness of breath, nosebleeds, or chest pain in severe cases.</s>
+
+<|user|> What is rheumatoid arthritis?</s>
+<|assistant|> Rheumatoid arthritis is an autoimmune disease causing joint inflammation. Symptoms include joint pain, swelling, stiffness (especially in the morning), and fatigue.</s>
+
+<|user|> What are the symptoms of strep throat?</s>
+<|assistant|> Strep throat symptoms include a sore throat, difficulty swallowing, fever, red or swollen tonsils, white patches on the throat, and swollen lymph nodes in the neck.</s>
+
+<|user|> What is asthma?</s>
+<|assistant|> Asthma is a chronic respiratory condition causing airway inflammation and narrowing. Symptoms include wheezing, shortness of breath, chest tightness, and coughing, often worse at night or early morning.</s>
+
+<|user|> What are the symptoms of COVID-19?</s>
+<|assistant|> COVID-19 symptoms include fever, dry cough, fatigue, shortness of breath, loss of taste or smell, sore throat, and body aches. Severe cases may involve chest pain or difficulty breathing.</s>
+
+<|user|> What is irritable bowel syndrome?</s>
+<|assistant|> Irritable bowel syndrome (IBS) is a digestive disorder causing abdominal pain, bloating, diarrhea, or constipation, often triggered by stress or certain foods.</s>
+
+<|user|> What are the symptoms of a urinary tract infection?</s>
+<|assistant|> Urinary tract infection (UTI) symptoms include a strong urge to urinate, burning sensation during urination, cloudy or strong-smelling urine, and pelvic pain, especially in women.</s>
+
+<|user|> What is migraines?</s>
+<|assistant|> Migraines are severe headaches often accompanied by nausea, vomiting, and sensitivity to light or sound. Some people experience visual disturbances (auras) before the headache.</s>
+
+<|user|> What are the health benefits of drinking green tea?</s>
+<|assistant|> Green tea offers several health benefits, including:
+- **Antioxidants**: Contains polyphenols that combat cell damage and reduce inflammation.
+- **Heart Health**: May lower cholesterol and blood pressure, reducing heart disease risk.
+- **Brain Function**: Caffeine and L-theanine improve focus and alertness.
+- **Weight Management**: Boosts metabolism, aiding fat burning.
+- **Immune Support**: Catechins have antibacterial properties, supporting overall immunity.
+Always consult a doctor for personalized advice.</s>
+
+### Technology and Programming
+<|user|> Can you explain the concept of object-oriented programming in simple terms?</s>
+<|assistant|> Object-oriented programming (OOP) is a way to design code using "objects" that combine data (like variables) and actions (like functions) related to that data. Think of objects as real-world things, like a car with properties (color, speed) and behaviors (drive, stop). OOP makes code organized, reusable, and easier to manage using concepts like classes, inheritance, and encapsulation.</s>
+
+<|user|> What is machine learning?</s>
+<|assistant|> Machine learning is a branch of artificial intelligence (AI) that focuses on building systems that can learn from and make decisions based on data. Instead of being explicitly programmed to perform a task, these systems use algorithms and statistical models to analyze patterns in data and make predictions or decisions without being specifically programmed for the task.
+Types include:
+1. **Supervised learning**: Learns from labeled data.
+2. **Unsupervised learning**: Finds patterns in unlabeled data.
+3. **Reinforcement learning**: Learns via rewards or penalties.
+Applications include image recognition, recommendation systems, and medical diagnosis.</s>
+
+<|user|> What is GPT-2?</s>
+<|assistant|> GPT-2 is a transformer-based language model developed by OpenAI, released in 2019 as a successor to GPT-1. Trained on diverse internet text to predict the next word in a sequence, it generates coherent, contextually relevant text. Used for tasks like text completion, summarization, and conversation, it comes in various sizes, with the largest having 1.5 billion parameters.</s>
+
+<|user|> How do I fine-tune a GPT-2 model?</s>
+<|assistant|> To fine-tune a GPT-2 model:
+1. **Prepare Dataset**: Create a text file with task-specific examples.
+2. **Install Libraries**: Use `transformers`, `torch`, and `datasets`.
+3. **Load Model**: Use `AutoModelForCausalLM.from_pretrained("gpt2")`.
+4. **Set Parameters**: Configure learning rate, batch size, epochs.
+5. **Training Pipeline**: Use `Trainer` from `transformers` with your dataset.
+6. **Train**: Call `trainer.train()`.
+7. **Save Model**: Use `model.save_pretrained("your_model_path")`.
+Fine-tuning adapts GPT-2 to specific domains or tasks.</s>
+
+<|user|> What is the difference between embedding models and language models?</s>
+<|assistant|> **Embedding Models**: Convert text into fixed-size numerical vectors (embeddings) capturing semantic meaning. Used for similarity comparison, clustering, and retrieval (e.g., Word2Vec, sentence-transformers). Smaller, faster, no text generation.
+**Language Models**: Predict word sequences, generate coherent text, and perform NLP tasks (e.g., GPT-2, BERT). Larger, resource-intensive, capable of text generation and understanding.
+**Key Difference**: Embedding models focus on semantic representation; language models focus on generation and comprehension.</s>
+
+<|user|> How can I evaluate the quality of my fine-tuned model?</s>
+<|assistant|> To evaluate a fine-tuned model:
+1. **Perplexity**: Lower values indicate better prediction.
+2. **Human Evaluation**: Rate output quality, relevance, coherence.
+3. **Task-Specific Metrics**: Use accuracy, F1 (classification), BLEU, ROUGE (generation), or exact match (QA).
+4. **A/B Testing**: Compare with base model.
+5. **Consistency Check**: Ensure consistent answers to similar questions.
+6. **Bias/Toxicity Check**: Assess for unwanted outputs.
+7. **Performance Metrics**: Measure inference speed, resource use.
+Combine methods for a comprehensive evaluation.</s>
+
+<|user|> What are some best practices for prompt engineering?</s>
+<|assistant|> Best practices for prompt engineering:
+1. **Be Specific**: Provide clear task instructions and output format.
+2. **Use Examples**: Include few-shot examples for desired behavior.
+3. **Structure Prompts**: Use consistent formatting with context and instructions.
+4. **Control Tone**: Specify style, formality, or persona.
+5. **Simplify Tasks**: Break complex requests into steps.
+6. **Provide Context**: Include relevant background.
+7. **Use Delimiters**: Separate prompt sections (e.g., ###).
+8. **Iterate**: Test and refine prompts.
+9. **Chain-of-Thought**: Encourage step-by-step reasoning.
+10. **Manage Tokens**: Stay concise within limits.
+11. **System Messages**: Set model behavior constraints.</s>
+
+<|user|> How do I handle long context in language models?</s>
+<|assistant|> To handle long context:
+1. **Chunking**: Split text into smaller segments.
+2. **Summarization**: Condense content to key points.
+3. **Sliding Window**: Process text in overlapping segments.
+4. **Retrieval-Augmented Generation (RAG)**: Retrieve relevant info externally.
+5. **Fine-Tuning**: Train for longer contexts.
+6. **Hierarchical Processing**: Analyze at sentence, paragraph, document levels.
+7. **Key Info Extraction**: Prioritize critical content.
+8. **Memory Mechanisms**: Store/recall earlier info.
+9. **Use Longer-Context Models**: Select models with larger windows.
+10. **Compression**: Use recursive summarization.
+Choose based on use case and resources.</s>
+
+<|user|> What is sentence-transformers/all-MiniLM-L6-v2?</s>
+<|assistant|> sentence-transformers/all-MiniLM-L6-v2 is a lightweight sentence embedding model that converts text into 384-dimensional vectors capturing semantic meaning. Based on MiniLM (6 layers), it’s efficient, fast, and optimized for semantic search, clustering, similarity comparison, and recommendation systems. Trained on over 1 billion sentence pairs, it’s ideal for production use due to low resource needs.</s>
+
+<|user|> How can I implement a memory system for my chatbot?</s>
+<|assistant|> To implement a chatbot memory system:
+1. **Short-Term Memory**: Store recent messages (user inputs, bot responses).
+2. **Long-Term Storage**: Use a vector database for persistent info.
+3. **Retrieval**: Implement semantic search with embedding models (e.g., all-MiniLM-L6-v2).
+4. **Memory Organization**: Categorize facts, preferences; prioritize recency.
+5. **Integration**: Enhance prompts with retrieved memories; decide when to use memory vs. model knowledge.
+6. **Steps**: Use embedding model, set up vector DB (e.g., FAISS), encode/store/retrieve info.
+7. **Evaluation**: Test recall accuracy, response relevance, context maintenance.
+Improves personalization and consistency.</s>
+
+<|user|> What are the limitations of current language models?</s>
+<|assistant|> Limitations of current language models:
+1. **Hallucinations**: Generate plausible but incorrect info.
+2. **Knowledge Cutoff**: Limited to training data’s timeframe.
+3. **Context Window**: Fixed limit on input length.
+4. **Reasoning**: Struggle with complex logic or math.
+5. **Understanding**: Lack true comprehension, rely on patterns.
+6. **Bias/Toxicity**: Reflect training data biases.
+7. **Resource Intensity**: Require significant compute power.
+8. **Consistency**: Vary answers for similar questions.
+9. **Multimodal Limits**: Primarily text-based.
+10. **No Self-Correction**: Limited output evaluation.
+11. **Privacy**: Risk of memorizing sensitive data.
+12. **No Agency**: Cannot act in the real world without integration.</s>
+
+<|user|> How do I create a custom dataset for fine-tuning?</s>
+<|assistant|> To create a custom dataset for fine-tuning:
+1. **Define Objective**: Specify task, desired behavior, quality criteria.
+2. **Collect Data**: Gather relevant text or create examples; ensure diversity.
+3. **Prepare Data**: Clean text, structure (JSON/CSV/TXT), split into train/validation (80/20).
+4. **Quality Check**: Review samples, remove sensitive content, ensure consistency.
+5. **Format**: Use model-specific tokens (e.g., chat template for GPT).
+6. **Technical Considerations**: Balance dataset, augment if limited, optimize sequence length.
+7. **Document**: Record sources, preprocessing, use case, limitations.
+High-quality datasets are critical for effective fine-tuning.</s>
+
+<|user|> What is the difference between fine-tuning and prompt engineering?</s>
+<|assistant|> **Fine-Tuning**: Updates model weights via training on a task-specific dataset, creating a new model version. Resource-intensive, permanent, suited for specialized domains. Requires technical expertise.
+**Prompt Engineering**: Crafts input instructions to guide model behavior without changing weights. Temporary, low-resource, flexible, accessible to non-technical users.
+**Differences**: Fine-tuning is permanent and broad; prompt engineering is input-specific and adjustable. They’re complementary: fine-tune for core capabilities, use prompts for specific tasks.</s>
+
+### Creative Writing
+<|user|> Write a haiku about a forest.</s>
+<|assistant|> Whispering soft winds,
+Ancient trees reach for the sky,
+Earth's heartbeat echoes.</s>
+
+<|user|> Write a short story about a lost astronaut.</s>
+<|assistant|> Drifting in the void, Astronaut Elara's tether had snapped during a routine repair on her ship. Stars spun around her, silent and endless. Her suit's oxygen ticked down—two hours left. She activated her distress beacon, a faint pulse in the cosmic dark. Memories of Earth flooded her: her daughter's laughter, the smell of rain. Then, a blip on her visor. A rescue drone, sent from a nearby station, locked onto her signal. As it pulled her to safety, Elara whispered, "I'm coming home."</s>
+
+### Art and Culture
+<|user|> What is the significance of the Mona Lisa painting?</s>
+<|assistant|> The Mona Lisa, painted by Leonardo da Vinci around 1503-1506, is significant for:
+- **Artistic Innovation**: Its use of sfumato (soft blending) and realistic depth set new standards in portraiture.
+- **Expression**: The subject’s enigmatic smile sparks curiosity and debate.
+- **Cultural Impact**: It’s one of the most recognized and visited artworks, housed in the Louvre.
+- **Historical Value**: Its theft in 1911 and recovery boosted its fame, making it a symbol of art history.</s>
+
+
+<|user|>
+Describe the process of making chocolate from cocoa beans.
+</s>
+<|assistant|>
+Making chocolate from cocoa beans involves:
+1. **Harvesting**: Cut cocoa pods, extract beans.
+2. **Fermentation**: Ferment beans 2-7 days for flavor.
+3. **Drying**: Sun-dry beans to remove moisture.
+4. **Roasting**: Roast to enhance flavor.
+5. **Winnowing**: Remove shells, keep nibs.
+6. **Grinding**: Grind nibs into cocoa mass.
+7. **Conching**: Mix/heat for smooth texture.
+8. **Tempering**: Cool/reheat for stable crystals.
+9. **Molding**: Pour into molds, cool into bars.
+Sugar or milk may be added for specific types.
+</s>
+
+<|user|>
+What are some tips for reducing plastic waste?
+</s>
+<|assistant|>
+To reduce plastic waste:
+- **Use Reusable Items**: Carry reusable bottles, bags, straws.
+- **Choose Alternatives**: Opt for glass, metal, paper packaging.
+- **Buy in Bulk**: Use bulk bins to avoid plastic.
+- **Recycle Properly**: Follow local recycling guidelines.
+- **Avoid Single-Use Plastics**: Skip cutlery, plates, lids.
+- **Support Sustainable Brands**: Choose eco-friendly packaging.
+Small changes have a big impact.
+</s>
+
+<|user|>
+Hi
+Hello
+</s>
+<|assistant|>
+I'm perfectly fine. Is there anything I can help you with?
+</s>
+<|user|>
+Are you a bot?
+</s>
+<|assistant|>
+No, I am an assistant. Is there anything I can help you with?
+</s>
+
+<|user|> Can you provide the Conflict of Interest Policy for Finance Trust Bank? </s>
+<|assistant|> Sure, here's the Conflict of Interest Policy for Finance Trust Bank:
+
+1. Policy Statement
+
+1.1 Finance Trust Bank is committed to conducting business in an honest, open, and ethical manner, in compliance with all applicable laws.
+
+1.2 The Bank ensures that all potential conflicts of interest are identified and addressed promptly and appropriately.
+
+1.3 The purpose of this policy is to:
+a) Outline the responsibilities of employees and the Bank in observing and upholding our stance on conflicts of interest.
+b) Provide guidance on identifying and reporting potential conflicts of interest. </s>
+
+<|user|> What are the guiding principles of the policy? </s>
+<|assistant|> The guiding principles of the Conflict of Interest Policy are:
+
+2.1 Employees must avoid situations where personal interests conflict with their duties and responsibilities to Finance Trust Bank.
+
+2.2 Employees are required to disclose in writing any business or personal interests that may interfere with their responsibilities to the Bank.
+
+2.3 Private business activities must not be conducted during working hours or using Bank resources, including telephones, computers, emails, vehicles, or other facilities.
+
+2.4 Employees with private business interests must declare these in writing to their immediate supervisor.
+
+2.5 Employees must disclose any interests in businesses that may enter transactions with Finance Trust Bank.
+
+2.6 Outside interests, such as directorships, ownership, part-ownership, or material shareholdings in companies or consultancies likely to do business with the Bank, must be declared to the employee's Line Manager. This includes interests of a spouse, partner, close relative, or other close family members.
+
+2.7 Employees must immediately disclose significant gifts received from clients, suppliers, or business counterparts in writing to their immediate manager, who will decide on the matter.
+
+2.8 The immediate supervisor must investigate any reported conflicts and inform the Human Resource Manager.
+
+2.9 If a personal relationship develops between two employees in the workplace, the senior employee must notify their manager to confirm no conflict of interest exists or will arise. The Bank may reassign one of the employees if deemed necessary.
+
+2.10 Failure to disclose a conflict of interest may result in disciplinary action, including dismissal. </s>
+
+<|user|> What does the policy say about outside employment? </s>
+<|assistant|> The policy on outside employment states:
+
+3.1 Employees must not work for another organization if it creates a conflict of interest or places excessive demands on their time.
+
+3.2 All outside positions or employment must be disclosed to the Head of Human Resources, who will determine if a conflict exists. If a conflict is identified, the employee will not be permitted to continue or accept that position.
+
+3.3 Employees must disclose if an immediate family or household member holds a position with a firm that competes with or does business with Finance Trust Bank and can influence strategic decisions or interact with senior positions. The Head of Human Resources will review and resolve any conflicts.
+
+3.4 Employees must not invest in or participate in partnerships or entities that acquire assets from or provide services to Finance Trust Bank. If such an investment is considered, the employee must notify the Head of Human Resources immediately. </s>
+
+<|user|> What about family members doing business with the Bank? </s>
+<|assistant|> Regarding family members doing business with Finance Trust Bank:
+
+4.1 Employees must disclose to the Head of Human Resources any intent to hire or engage a family member or their firm to provide goods or services to the Bank. </s>
+
+<|user|> What are the rules for investments under this policy? </s>
+<|assistant|> The policy on investments includes:
+
+5.1 Employees may generally invest in shares of publicly traded companies. Investments in private entities are allowed unless the entity competes with, does business with, or seeks to do business with Finance Trust Bank, and the investment is significant.
+
+5.2 Neither employees nor their immediate family or household members may hold significant investments in private entities that compete with or do business with Finance Trust Bank without approval from the Managing Director. A significant interest is one that could impair, or appear to impair, the employee’s ability to act solely in the Bank’s best interests.
+
+5.3 Even small investments in public or private entities may create a conflict of interest or embarrassment if the entity has or is contemplating a significant relationship with Finance Trust Bank.
+
+5.4 Employees must avoid even the appearance of a conflict when investing in organizations that do business with, seek to do business with, or compete with Finance Trust Bank. Employees must not engage in insider trading using material non-public information, which is illegal and against Bank policy. </s>
+
+<|user|> What does the policy say about business opportunities? </s>
+<|assistant|> The policy on business opportunities states:
+
+6.1 Employees and their immediate family or household members must not accept business opportunities, commissions, or advantageous financial arrangements from customers, vendors, or business partners of Finance Trust Bank.
+
+6.2 Employees must not take personal advantage of business opportunities learned through their employment or participate in initial public stock offerings from firms doing or seeking to do business with the Bank. </s>
+
+<|user|> How does the policy address an employee's private life? </s>
+<|assistant|> The policy regarding private life and the Bank's image is:
+
+7.1 Employees must ensure their private life does not compromise their productivity or the Bank’s image. This includes avoiding financial indiscipline, fraud, theft, forgery, proven drunkenness, assault, or criminal convictions relevant to employment. </s>
+
+<|user|> What happens if someone violates this policy? </s>
+<|assistant|> The policy on disciplinary action states:
+
+8.1 Breaches of this policy constitute misconduct and will be addressed under Finance Trust Bank’s Disciplinary and Grievance Handling procedures. This may result in dismissal, and where appropriate, breaches of the law will be reported to the authorities. </s>
+
+# Separation from Employment Policy
+<|user|> Can you provide the Separation from Employment Policy for Finance Trust Bank? </s>
+<|assistant|> Here's the Separation from Employment Policy for Finance Trust Bank:
+
+1. Policy Statement
+
+1.1 A confirmed employee holds a contract of service with Finance Trust Bank that can be terminated by either party by giving notice or payment in lieu of notice.
+
+2. Objectives of the Policy
+
+2.1 The objectives are:
+a) To provide the means to end the employment relationship.
+b) To outline procedures for lawful termination.
+c) To clarify entitlements at the time of exit. </s>
+
+<|user|> What are the circumstances under which employment can be terminated? </s>
+<|assistant|> Employment may be terminated under the following circumstances:
+a) Resignation
+b) Retirement
+c) Termination with notice
+d) Dismissal with notice
+e) Summary dismissal
+f) Termination on medical grounds
+g) Redundancy
+h) Expiry of fixed-term contract
+i) Death </s>
+
+<|user|> Can you explain the resignation process? </s>
+<|assistant|> The resignation process is as follows:
+
+4.1 Resignation is a voluntary act by the employee to terminate employment with Finance Trust Bank.
+
+4.2 An employee must notify the Managing Director, with a copy to the Head of Human Resources, giving notice based on service duration:
+a) Two weeks for service over six months but less than one year.
+b) One month for service over one year but less than five years.
+c) Two months for service between five and ten years.
+d) Three months for service of ten years or more.
+
+4.3 Employees must prepare a handover report detailing tools and assignments, discussed with the incoming incumbent or Line Manager, and complete a clearance checklist (Appendix 18).
+
+4.4 The clearance process includes a medical report from a Bank-approved hospital or doctor.
+
+4.5 An exit interview may be scheduled to discuss reasons for resignation and its impact on benefits.
+
+4.6 Resignation is not accepted if disciplinary proceedings that could lead to dismissal are pending. The Bank may continue these proceedings during the notice period.
+
+4.7 Resignation notices shorter than required will require payment in lieu of notice days, unless management waives this in genuine cases of personal difficulty, recovering salary for the notice period. Any owed money will be recovered before final payment.
+
+4.8 Termination by resignation takes effect at the end of the notice period unless the Bank waives it in writing.
+
+4.9 Employees who resign are eligible for:
+a) Pay for days worked but not yet paid.
+b) Accrued but untaken annual leave.
+c) Other terminal benefits as per the Manual.
+
+4.10 The Head of Human Resources can abridge notice periods or accept payment in lieu for all positions except senior managers, where the Managing Director or Board of Directors decides. </s>
+
+<|user|> What does the policy say about retirement? </s>
+<|assistant|> The retirement policy includes:
+
+5.1 Employees retire at age 60, based on the date of birth recorded in Finance Trust Bank's records.
+
+5.2 Requests to change the recorded date of birth are not entertained.
+
+5.3 The Bank will advise employees on impending retirement, final leave, and entitlements.
+
+5.4 The Bank may retire an employee before 60 due to poor health or other inabilities rendering them unfit to work.
+
+5.5 Retired employees re-employed do not receive the Bank's 10% NSSF contribution but may contribute their 5% to NSSF.
+
+6. Voluntary Retirement
+
+6.1 Employees may voluntarily retire before age 58 after 10 years of continuous service.
+
+6.2 Voluntary retirees are entitled to all retirement benefits earned up to the time of retirement. </s>
+
+<|user|> Can retired employees be re-engaged? </s>
+<|assistant|> Yes, the policy on re-engagement after retirement states:
+
+7.1 Retired employees may be rehired on contract if needed, as determined by the Board of Directors.
+
+7.2 The Appointing Authority may employ a retired employee on a contract basis if their services are necessary, with terms decided case by case.
+
+7.3 Re-hired employees within six months of retirement may be interviewed at Management's discretion.
+
+7.4 Re-hired employees enter a new contract, not considered a continuation of prior employment.
+
+7.5 Re-engaged staff are not eligible for additional retirement benefits.
+
+7.6 Upon retirement, the Human Resource Department prepares documentation for NSSF savings, provident fund, or gratuity after full handover. </s>
+
+<|user|> What is the procedure for retirement? </s>
+<|assistant|> The retirement procedure is:
+
+8.1 For regular retirement, employees are notified at least two months in advance.
+
+8.2 For voluntary retirement, employees apply to the Head of Human Resources through their Head of Department, effective only upon written acceptance.
+
+8.3 The Human Resource Department notifies employees of mandatory retirement in writing before the due date.
+
+8.4 The Human Resource Department arranges the retirement package processing.
+
+8.5 All retirees receive a certificate of service. </s>
+
+<|user|> What are the rules for termination with notice? </s>
+<|assistant|> Termination with notice follows these rules:
+
+9.6 Employees terminated with notice are paid up to the last day of the notice period and receive entitlements per the Employment Act.
+
+9.7 Notice periods are:
+a) Two weeks for service over six months but less than one year.
+b) One month for service over one year but less than five years.
+c) Two months for service between five and ten years.
+d) Three months for service of ten years or more. </s>
+
+<|user|> What happens if an employee is terminated on medical grounds? </s>
+<|assistant|> Termination on medical grounds is outlined as:
+
+10.1 Employees unable to work due to sickness for one month receive full pay and contract benefits.
+
+10.2 If sickness continues, extended sick leave is granted:
+a) Up to six months on full pay for injuries or scheduled diseases from employment.
+b) Up to two months on full pay for other illnesses.
+
+10.3 If the employee does not recover after the extended period, their contract may be terminated on medical grounds.
+
+10.4 Unfitness to work must be certified by a Bank-approved medical doctor or hospital. </s>
+
+<|user|> What is summary dismissal, and how does it work? </s>
+<|assistant|> Summary dismissal is covered as follows:
+
+11.1 Summary dismissal is reserved for fundamental breaches of the employment contract, gross misconduct, gross negligence, or infractions listed in the sanction grid (Appendix 19).
+
+11.2 Summarily dismissed employees are not entitled to notice, payment in lieu, gratuity, severance, or other contractual benefits.
+
+11.3 A disciplinary hearing per the Disciplinary and Grievance Handling Procedure is conducted before a summary dismissal decision. </s>
+
+<|user|> What is dismissal with notice? </s>
+<|assistant|> Dismissal with notice is described as:
+
+12.1 For misconduct or poor performance as defined in the sanction grid (Appendix 21), dismissal with notice may be the first disciplinary step after a hearing (Appendix 20).
+
+12.2 Misconduct involves breaches of Bank policies, rules, procedures, or minor infractions, which may lead to dismissal. </s>
+
+<|user|> How does the policy handle redundancy? </s>
+<|assistant|> The redundancy policy states:
+
+13.1 Redundancy may occur due to financial constraints, reduced business, restructuring, or technological advancements requiring staff reduction.
+
+13.2 Redundancy is the involuntary loss of employment due to excess manpower, decreased activities, or financial inability, not the fault of the employer or employee.
+
+13.3 A special committee, including the Chairperson of the Board, Board Committee Chairs, Managing Director, Heads of Departments, or external consultants, sets criteria for redundancy.
+
+13.4 Affected employees receive one to two months' notice (where possible) and may receive an ex-gratia payment of two weeks’ gross pay per year worked.
+
+13.5 Redundant employees receive notice or payment in lieu and all terminal benefits. </s>
+
+<|user|> What happens when a fixed-term contract expires? </s>
+<|assistant|> For fixed-term contracts:
+
+14.1 A fixed-term contract expires at the end of its period.
+
+14.2 If the employee's services are no longer needed, the employment relationship ends automatically unless renewed by Finance Trust.
+
+14.3 There is no presumption of automatic renewal due to time lapse or delayed communication.
+
+14.4 Employees must prepare a handover before contract expiry unless renewal is confirmed. </s>
+
+<|user|> What are exit interviews, and how are they conducted? </s>
+<|assistant|> Exit interviews are handled as follows:
+
+15.1 Exiting employees undergo an exit interview with the Human Resource Department and complete an Exit Interview form (Appendix 22).
+
+15.2 The Human Resource Department may hold exit interviews with dismissed employees at its discretion.
+
+15.3 The purpose is to explain the exit procedure, understand reasons for exit, and improve service. </s>
+
+<|user|> What are the handover procedures for exiting employees? </s>
+<|assistant|> Handover procedures include:
+
+16.1 Except for summary dismissal, exiting employees must hand over duties to their immediate supervisor or Head of Department, clearing pending work.
+
+16.2 Employees must return all Bank documents and assets in good condition, or benefits may be withheld to cover losses.
+
+16.3 A handover report, signed by the employee and supervisor or Head of Department, is required.
+
+16.4 A clearance form is submitted to the Human Resource Department.
+
+16.5 Termination benefits are paid only after a successful handover.
+
+16.6 Employees must settle outstanding debts, with dues deducted from terminal benefits. Staff loans convert to normal loans per credit policy without preferential benefits.
+
+16.7 If no terminal benefits are available, employees must clear dues or provide a repayment schedule. </s>
+
+# Dress Code & Appearance Policy
+<|user|> Can you provide the Dress Code & Appearance Policy for Finance Trust Bank? </s>
+<|assistant|> Here's the Dress Code & Appearance Policy for Finance Trust Bank:
+
+1. Policy Statement
+
+1.1 To promote and portray a good image of the company, an employee shall at all times appear decent and respectable while at work and when representing Finance Trust before clients, suppliers, and affiliates. </s>
+
+<|user|> What are the guiding principles of the dress code policy? </s>
+<|assistant|> The guiding principles of the Dress Code & Appearance Policy are:
+
+2.1 All employees must be clean, well-groomed, and wear clothes that are work-appropriate.
+
+2.2 All clothes worn by employees must project professionalism. Clothes of a revealing nature, such as cut-off tops, spaghetti straps, and halter-necks that expose an inappropriate amount of cleavage or body parts, are prohibited.
+
+2.3 Shorts, baggy pants, hats, and caps are not acceptable attire for the business office.
+
+2.4 Visible tattoos, body piercings, and similar body art must be covered during business hours.
+
+2.5 Employees must refrain from wearing clothes with symbols or language that is offensive, inappropriate, represents political orientation, or promotes a competitor to the business of the Bank.
+
+2.6 Employees are required to adhere to the dress code for specific job sites, which may include protective gear such as helmets, gloves, goggles, overalls, or ear plugs.
+
+2.7 All employees are encouraged to wear Finance Trust Corporate wear on established days as communicated by the Human Resource Department.
+
+2.8 Other guidelines on dress code shall be communicated to staff by the Human Resource Department.
+
+2.9 All employees shall have their company identity card conspicuously displayed during working hours at their respective workstations. </s>
+
+<|user|> What happens if an employee violates the dress code policy? </s>
+<|assistant|> The policy on disciplinary action states:
+
+3.1 Breaches of the dress code and appearance policies may be dealt with under the Company’s disciplinary procedures. This may lead to dismissal from employment with the Bank. </s>
+
+**Disciplinary & Grievance Handling Procedures**
+
+<|user|> Can you provide the Disciplinary & Grievance Handling Procedures for Finance Trust Bank? </s>
+<|assistant|> Here's the Disciplinary & Grievance Handling Procedures for Finance Trust Bank:
+
+26.1 Purpose
+
+26.1.1 Appropriate standards of behaviour have a close correlation with high quality of work. The purpose of this policy is to establish a broad framework for a consistent approach to the management of employee discipline.
+
+26.1.2 To establish the systematic management of employee disciplinary matters and grievance handling in the Bank to create a conducive environment that enhances and sustains high staff productivity.
+
+26.2 Policy Statement
+
+The Bank will create and sustain a great working environment where the rules and regulations of the business are observed in a manner that is fair to both the Bank and the employees.
+
+26.3 Scope
+
+This policy is applicable to all employees of Finance Trust Bank. </s>
+
+<|user|> What are the principles of discipline under this policy? </s>
+<|assistant|> The principles of discipline are:
+
+26.4.1 Disciplinary measures will depend on the circumstances of the violation and will be applied in a manner consistent with Finance Trust's policies. Consideration will be given to whether a violation was intentional, as well as to the level of good faith shown by an employee in reporting the violation or in cooperating with any resulting investigation or plan of remediation.
+
+26.4.2 The Bank will ensure that disciplinary and grievance handling is aligned to the statutory and regulatory requirements of the Republic of Uganda.
+
+26.4.3 The Bank will ensure that disciplinary and grievance cases are resolved promptly, objectively, with sensitivity and in confidentiality.
+
+26.4.4 All disciplinary matters concerning employees’ performance or conduct shall be referred to the Human Resource Department to commence disciplinary proceedings. In all cases of a disciplinary nature, the following rules of natural justice shall apply: -
+
+a) The right to be informed in writing on the nature of the infraction against employee.
+
+b) The right to be given ample time to prepare for one’s defence in at least Seven (7) working days prior to the hearing date.
+
+c) The right to be heard.
+
+d) The right to representation.
+
+e) The right to appeal on specified matters. </s>
+
+<|user|> What are the key definitions in the policy? </s>
+<|assistant|> The key definitions are:
+
+26.5 Definitions
+
+i) Grievance: A grievance is a complaint that has been formally raised to the Bank (employer) by an aggrieved employee.
+
+ii) Disciplinary action: It is an action taken by the Bank (employer) against an offending employee. This shall be guided by the Sanction grid referred to in Appendix 21 hereto.
+
+iii) Gross misconduct: Gross misconduct is a serious offence committed by an employee, and includes fundamental breach of the employment contract, gross negligence, breach of the Bank’s values, ethics and policies, leading to summary dismissal.
+
+iv) Summary dismissal: Termination of the employment contract of an employee due to gross misconduct, without notice or with less notice than that to which the employee is entitled by any statutory provision or contractual term.
+
+v) Loss of confidence: This arises when the Bank (employer) loses trust in an employee which may lead to termination.
+
+vi) Re-instatement into employment: Re-employment of an employee and treating the employee in all respects as if the employee’s employment had not been terminated. </s>
+
+<|user|> What are the roles and responsibilities outlined in the policy? </s>
+<|assistant|> The roles and responsibilities are:
+
+26.6.1 The Board of Directors
+
+a) Review and approve this policy.
+
+b) Review key issues arising from this policy.
+
+c) Review disciplinary and grievance matrices for the Bank as per the HR Key Performance Indicators.
+
+d) Consider for approval the recommendations of the Disciplinary Committee to dismiss a staff member of EXCO.
+
+26.6.2 The HR Committee of the Board
+
+a) Review and recommend revisions to this policy.
+
+b) Serve as the Disciplinary Appeals Committee for disciplinary and grievance handling for Heads of Departments.
+
+c) Review disciplinary and grievance handling matrices as per the HR Key Performance Indicators.
+
+26.6.3 The Executive Committee (EXCO)
+
+a) Review and recommend revisions to this policy.
+
+b) Serve as the Appeals Committee for disciplinary and grievance handling for managers below head of department.
+
+c) Analyse and recommend to the HR Committee of the Finance Trust Board the issues as per the disciplinary and grievance handling matrices.
+
+d) Review disciplinary and grievance matrices for the Bank as per the HR Key Performance Indicators.
+
+26.6.4 Managing Director
+
+a) Appoint members of the Disciplinary Committees for Finance Trust Bank in accordance with this Policy.
+
+b) Appoint members of the Disciplinary Appeal Committees for Finance Trust Bank in accordance with this policy.
+
+c) Appoint members of the Grievance Handling Committees for the Bank.
+
+d) Review disciplinary and grievance matrices for the Bank as per the HR Key Performance Indicators.
+
+26.6.5 Human Resources Department
+
+a) Ensure implementation of this policy across the Bank.
+
+b) Review and recommend revisions to this policy.
+
+c) Manage this policy and its procedures.
+
+d) Collate and provide the information and data in relation to disciplinary and grievance cases and convey the same to the relevant committee.
+
+e) Train employees and line managers on disciplinary and grievance handling.
+
+f) Develop, maintain and review disciplinary and grievance handling matrices.
+
+g) Analyse and recommend to the Managing Director and EXCO the issues as per the disciplinary and grievance handling matrices.
+
+h) Commence suspension and institution of disciplinary processes.
+
+26.6.6 Disciplinary Committee
+
+a) Receive from the Human Resource Department the disciplinary case(s) information and data.
+
+b) Fully consider the facts and information regarding the case(s), prior to the disciplinary hearing(s).
+
+c) Hear disciplinary cases and make appropriate decisions.
+
+d) Ensure that the employees appearing before the disciplinary committee are accorded a fair hearing.
+
+e) Recommend policy changes and or process improvements on gaps noted in cases handled.
+
+26.6.7 Disciplinary Appeal Committee
+
+a) Receive from the Human Resource Department the disciplinary case(s) information and data.
+
+b) Fully consider the facts and information regarding the case(s), prior to the disciplinary appeal hearing(s).
+
+c) Hear disciplinary appeal cases and make decisions or appropriate recommendations thereof.
+
+d) Recommend policy changes and or process improvements on gaps noted in cases handled. </s>
+
+<|user|> What are the disciplinary procedures? </s>
+<|assistant|> The disciplinary procedures are:
+
+26.7.1 The disciplinary procedures aim to ensure that all disciplinary actions are carried out in a fair, consistent and professional manner. This section endeavours to detail such deviations or offences punishable under the respective categories, however, the lists are not exhaustive.
+
+26.7.2 All supervisors are required to deal with misconduct and/or deviant behaviour at the earliest opportunity, preferably on the spot. Where this is not possible the matter should be referred to the Head of Human Resources or Chairperson HRC for further action. Where it is misconduct involving fraud, the matter should be referred to the Head of Investigation for further action.
+
+26.7.3 All disciplinary hearings and actions are to be recorded in the employee’s personal file.
+
+26.7.4 There are three categories of infractions within Finance Trust, which will invoke a disciplinary hearing. These are:
+
+a) Misconduct.
+
+b) Gross Misconduct, and
+
+c) Poor Performance
+
+26.7.5 The disciplinary procedures may include but not be limited to: </s>
+
+<|user|> What is the process for suspension pending investigations? </s>
+<|assistant|> The process for suspension pending investigations is:
+
+26.8.1 Suspension pending investigations is not a disciplinary action. The purpose of this suspension is to remove a member of the team from the workplace pending an investigation for example, to prevent possible interference with evidence. Such investigation suspension shall be limited to suspected infractions that may lead to dismissal or termination of the staff.
+
+26.8.2 Only the Head, Human Resource or delegated person, has the authority to suspend an individual. The Head Human Resource in Consultation with the Legal Department shall determine circumstances that would warrant suspension of the employee pending investigations.
+
+26.8.3 The suspension shall not exceed a period of four (4) weeks and Finance Trust shall pay half the employee’s wages during the period of suspension.
+
+26.8.4 An employee suspended from duty will receive written confirmation indicating the reason for the suspension, the date and time from which the suspension will operate and the timescale of the ongoing investigation.
+
+26.8.5 Formal investigations should be carried out by the most appropriate Manager/department or personnel who are not directly involved with the incident being investigated. These personnel may involve others to assist with the investigation process. All the relevant facts should be gathered promptly as soon as is practicable after the incident. Where practically possible, statements should be taken from witnesses at the earliest opportunity. Any physical evidence should be preserved and/or photographed if reasonable to do so.
+
+26.8.6 If the matter involves significant incidents of fraud, is complex, has a high impact and is related to criminal activities then the matter must be referred to the Department in charge of Investigation for investigation.
+
+26.8.7 An investigation report should be prepared which outlines the facts of the case. This should be submitted to the Human Resource Department (in consultation with the Human Resource Committee) which will decide whether further action is required. Where appropriate, this report may be made available to the individual in case disciplinary hearing is anticipated and fixed.
+
+26.8.8 Where an investigation has been instigated, any disciplinary hearing shall be conducted after the report has been submitted to the Human Resource Committee through the Human Resource Department.
+
+26.8.9 Should anyone who is subject to disciplinary action resign during the course of it, the action will cease unless there are extenuating circumstances which require it's continuance. The subject of the discipline may also request that the disciplinary action continue.
+
+26.8.10 The suspended member of staff may be required to attend daily to the office at which s/he has been serving in order to aid in the investigation procedures. </s>
+
+<|user|> How is the Disciplinary Committee constituted? </s>
+<|assistant|> The constitution of the Disciplinary Committee is:
+
+26.9.1 The Disciplinary Committee will be composed of the Head of Human Resources, Head of Risk, Legal Manager, Head of ICT, Head of Credit and the Executive Director. This Committee will handle any and all discipline and performance related infractions.
+
+26.9.2 Where any member of the Disciplinary Committee is for justifiable reason unable to attend a disciplinary hearing, such member may appoint a designate from the same department to attend the meeting on his/her behalf.
+
+26.9.3 The Committee will be chaired by the Chairperson of the Human Resource Committee (HRC) who is the Executive Director, and the Head of Human Resources or their designate as the case may be the Secretary to the committee.
+
+26.9.4 The Human Resource Department shall ensure the Disciplinary Committee is well appraised with the allegations held against the affected staff(s).
+
+26.9.5 The investigator (from the investigation unit) will ensure to furnish the Chairperson of the Human Resource Committee with the investigation report (if any), or any findings made regarding the affected staff(s).
+
+26.9.6 The investigator may attend the disciplinary hearing to present the findings of the investigations but shall not take part in decision making.
+
+26.9.7 The affected staff may if s/he wishes put questions to the investigator.
+
+26.9.8 The panel shall comprise a minimum of four (4) members, excluding the Chairperson. In the absence of unanimity, the Chairperson shall have a casting vote.
+
+26.9.9 The Disciplinary panel shall be constituted depending on the grade of the employee in question. For employees falling in the FT1 and FT2 grade, disciplinary hearings shall be conducted by the Board Compensation Committee. </s>
+
+<|user|> What is the process for a formal disciplinary meeting or hearing? </s>
+<|assistant|> The process for a formal disciplinary meeting or hearing is:
+
+26.10.1 The Heads of Department (HODs) will advise Head Human Resources or Head of Risk where there is need to conduct a disciplinary hearing, as and when they deem it necessary. All fraud related hearing shall be guided by the Investigation Reports from the Investigation Unit.
+
+26.10.2 Head Human Resources will invite the staff to attend a formal disciplinary meeting. Where an investigation has been commenced, summons to the disciplinary hearing shall be after a report has been submitted and reviewed by the Head of Human Resource and Head of Legal.
+
+Summons
+
+26.10.3 The Head Human Resource shall issue Notification to attend the Disciplinary Hearing to the respective employee indicating the alleged infraction, the respective policy/rule infringed, the time, place, and date of the hearing along with other relevant documents where applicable. The notification shall also advise the affected employee of his/her right to call witnesses, and to come with a representative at the disciplinary hearing. A specimen of a letter inviting an employee to Disciplinary hearing is attached as Appendix 23.
+
+26.10.4 Such summons/notification will be issued and delivered to the affected employee not less than seven days from the date of the disciplinary hearing and the employee shall be given not less than seven (7) days to prepare for the hearing.
+
+26.10.5 Where the affected employee belongs to a Labour Union, the Labour Union representative shall be notified of the intended disciplinary hearing.
+
+Representation
+
+26.10.6 The employee is entitled to have a representative present with him/her at the meeting. In the case of a staff member the representative may be any person of their choice. In the case of a unionized employee the representation should include a shop steward and/or a member of the union executive.
+
+Introduction during the Hearing:
+
+26.10.7 The Chairperson or his or her designate shall introduce everyone and explain the purpose of meeting; explain that the hearing is to consider whether disciplinary action should be taken against the employee and explain how the hearing will be conducted.
+
+26.10.8 The Chairperson shall inquire from the staff if he/she has any objection to any member of the Disciplinary Committee on account of bias and if the staff has any preliminary issue to raise before the hearing commences.
+
+Laying the charge:
+
+26.10.9 During the hearing, the employee is confronted with the relevant facts by the Function Head or their representative [if the case is not fraud related], relaying the complaint to him/her and or calling of witnesses all of whom the employee shall have a right to cross-examine. Any relevant documents shall also be put to the employee.
+
+26.10.10 If the matter was investigated and a report to be used in the Disciplinary Committee, the investigator shall present the findings in the report to the Chairperson of the Human Resource Committee (Executive Director).
+
+Presenting the defense:
+
+26.10.11 The employee must be given the opportunity to:
+
+i) Respond to the complaint
+
+ii) Submit evidence.
+
+iii) Submit relevant documentation, and
+
+iv) Call witnesses if any.
+
+Adjournments & non-attendance
+
+26.10.12 At its discretion, the Disciplinary Committee may adjourn the hearing, for example if the employee is too distressed to continue or where further investigation is necessary or where the staff has requested (such request not being unreasonable) for more time to bring witnesses/evidence.
+
+26.10.13 If an employee fails to respond to the summons and the committee is satisfied that s/he was duly served, the disciplinary hearing will proceed in the employee`s absence. If the employee is absent for reasonable cause, the hearing shall be adjourned to the next convenient date. </s>
+
+<|user|> How are virtual disciplinary hearings conducted? </s>
+<|assistant|> The process for virtual disciplinary hearings is:
+
+26.11.1 The Disciplinary Committee may physically conduct disciplinary Hearings at the Head Office or may use the Bank’s technology enabled platforms to conduct a hearing.
+
+26.11.2 Where the Disciplinary Committee intends to use virtual hearing using Microsoft Teams, Zoom or any other online platform, the affected staff shall be informed in the Notification/Summons to attend the disciplinary Hearing.
+
+26.11.3 The Online platform to be used must be a Finance Trust Platform which shall enable both audio and video functions.
+
+26.11.4 The Human Resource shall circulate to the Disciplinary Committee and the affected staff member the link and dial in details for the e-meeting/hearing on the meeting invitation, on the agenda and by email.
+
+26.11.5 Quorum of the Disciplinary Committee shall be observed throughout the proceedings and the Chairperson shall do a roll call at the start, to ensure everyone is present.
+
+26.11.6 The Human Resource Department shall facilitate the affected staff and his/her representative to access the nearest branch where the staff can access the Bank’s technology to attend the disciplinary Hearing. The Branch Manager shall ensure that the staff gets a conducive and private place to attend the hearing. All internet and computer facilities shall be organised by the Bank.
+
+26.11.7 All audio-virtual proceedings shall be recorded. The Secretary to the Disciplinary Committee shall also simultaneously record minutes of the hearing.
+
+26.11.8 The Disciplinary Committee shall provide documents prior to the hearing and to the employee through Screen sharing during the hearing. Sharing documents prior to the hearing can be through email, google drive, dropbox, one drive or any other Bank enabled system.
+
+26.11.9 The Human Resource Department shall ensure that there is personnel to run the technical aspects of the Hearing and to ensure uninterrupted connectivity throughout the Disciplinary Hearing and security of proceedings.
+
+26.11.10 Where Virtual hearing has been adopted, the Human Resource Department shall ensure that the witnesses of the affected staff are transported to the nearest branch to access the Finance Trust’s internet connectivity and the online platform where the virtual hearing will be conducted. </s>
+
+<|user|> What happens after a disciplinary hearing? </s>
+<|assistant|> The process after a disciplinary hearing is:
+
+26.12.1 The committee will discuss and agree on the final decision(s) to be taken. The Head of HR shall communicate the final decision to the employee, under the signature of the Chairperson HRC.
+
+26.12.2 The Disciplinary Committee may decide at the end of the meeting or may adjourn the meeting to consider the evidence and the employee’s defense. In all cases, the Disciplinary Committee shall provide reasons for its decision.
+
+26.12.3 The committee’s decision must be made within five (5) working days of the disciplinary hearing and must be communicated to the Managing Director.
+
+26.12.4 Head Human Resource, or designated staff will communicate to the staff the decision of the committee in a letter, under the signature of the Chairperson HRC.
+
+26.12.5 If it is decided that the employee should be dismissed for gross misconduct, the reasons for the decision will be explained to the employee together with the employee’s right of appeal and how it can be pursued.
+
+26.12.6 If the employee’s culpability is only for an infraction amounting to misconduct and not gross misconduct the employee shall be cautioned or issued with a warning letter and may be placed on disciplinary suspension. The Caution letter, Warning letter and Suspension letter are attached under Appendix 24, Appendix 25 and Appendix 26 respectively.
+
+26.12.7 If the employee is absolved, he/she shall be reinstated back to work and any pay that may have been withheld during the period of investigative suspension shall be paid up.
+
+26.12.8 In case of the dismissal, the employee shall be informed of his/her right of appeal. The employee can attend the appeal hearing in person if they so wish. </s>
+
+<|user|> How is disciplinary action determined? </s>
+<|assistant|> The process for determining disciplinary action is:
+
+26.13.1 To determine appropriate disciplinary action, the Disciplinary Committee in consultation with the Head of Human Resources shall; -
+
+i) Consider the sanction indicated in the Sanction Grid as a punishment for the corresponding infraction.
+
+ii) Evaluate facts of the case and gather further information to establish aggravating and mitigating circumstances.
+
+iii) Any aggravating circumstances. Those that tend to increase the seriousness/gravity of the offense and merit increasing disciplinary actions. Examples of aggravating circumstances are:
+
+a) Employee has a previous record of similar offences within the past two years.
+
+b) Employee has been guilty of multiple or habitual misconduct or habitualness.
+
+c) Employee has caused Finance Trust great amount of damage or loss.
+
+d) Employee was motivated by a reward or a promise of a reward in the commission of the offence.
+
+e) Employee has benefited from the offence/ infraction.
+
+f) Employee occupies a position of trust and confidence such as those entrusted with safeguarding Finance Trust funds and properties.
+
+g) Employee has a poor performance record.
+
+h) Employee is under the influence of drugs or alcohol when he committed the offence.
+
+i) Employee has taken advantage of emergency situations.
+
+j) Employee has premeditated the commission of the infraction.
+
+k) Employee has imposed his position upon a subordinate to commit an offence.
+
+l) The Bank lost money or could have lost money.
+
+iv) Any mitigating Circumstances. Mitigating circumstances are those that tend to lessen the seriousness/gravity of the offense and merit decreasing disciplinary actions. Examples of mitigating circumstances are:
+
+a) Employee has been in the service of Finance Trust for a relatively long period of time.
+
+b) Employee has not committed a similar offence for the last five years.
+
+c) Employee has a good performance record.
+
+d) Employee has not caused substantial damage or loss to Finance Trust.
+
+e) Employee did not benefit from the offence.
+
+f) Employee admitted the guilt spontaneously.
+
+g) Employee did not have the intent to defraud.
+
+h) Employee erred in his or her judgement.
+
+i) Employee followed a wrong order of a superior in good faith or under threats, intimidation or duress. </s>
+
+<|user|> What is the appeals process for disciplinary actions? </s>
+<|assistant|> The appeals process is:
+
+26.14.1 Every employee has the right to appeal against the outcome of a disciplinary hearing, where the outcome of the disciplinary hearing has led to dismissal or loss of privileges or demotion. The basis of an appeal should be guided by the following parameters; -
+
+a) that the maximum sanction for the infraction in question is dismissal.
+
+b) that the disciplinary committee did not follow procedure.
+
+c) that the resulting disciplinary action was inappropriate.
+
+d) that disciplinary action was not warranted.
+
+e) that the panel was not duly constituted or was biased.
+
+f) that the disciplinary penalty imposed, being a fine is unfair.
+
+26.14.2 An appeal should be put in writing to the Appeals Committee through the Head, Human Resources. The letter of appeal may be constructed by the employee or their representative. The letter should contain the grounds for appeal and should be lodged within seven (7) days of receipt of the dismissal letter.
+
+26.14.3 An appeal will be arranged within 20 working days of receipt of the appeal letter.
+
+26.14.4 The Managing Director shall constitute the Appeals Committee to determine the appeal. The Affected employee may be notified to attend the Appeals’ hearing together with his/her representative.
+
+26.14.5 Where it has been availed sufficient information/ documentation pertaining the Appeal, the Appeals Committee may at its discretion, dispense with hearing of the appeal and rely on the availed information to reach a decision.
+
+26.14.6 The Disciplinary Appeals Committee shall be constituted by the Head Finance, Head Legal, Head of Compliance and any other Head of Department that may be designated by the Managing Director.
+
+26.14.7 Where the Appeal is by a member of Senior Management being the Managing Director and/or the Executive Director, the Appeal shall be addressed to the Board Compensation Committee.
+
+26.14.8 Where any member of the Appeals Committee is for justifiable reason unable to attend a hearing, such member may appoint a designate from the same department to attend the meeting on his/her behalf.
+
+26.14.9 The members of the Appeals Committee shall elect a Chairperson amongst themselves for each appeal.
+
+26.14.10 The Head Legal or their designate will be the Secretary to the Appeals committee.
+
+26.14.11 The panel shall comprise a minimum of three (3) members. In the absence of unanimity, the Chairperson shall have a casting vote. </s>
+
+<|user|> Who has the signing mandate for disciplinary processes? </s>
+<|assistant|> The signing mandate is:
+
+26.15 Signing Mandate
+
+The signing mandate for all documentation pertaining disciplinary processes shall be held by the Head, Human Resources. </s>
+
+<|user|> What happens if someone violates this policy? </s>
+<|assistant|> The policy on breaches states:
+
+26.16 Breaches to Policy
+
+Violation of this policy will constitute a disciplinary offence and any person breaching the policy will be subjected to disciplinary action, up to and including termination of employment. </s>
